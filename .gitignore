@@ -1,0 +1,29 @@
+# Dataset files
+data/
+Complete_Project_Extracted/
+
+# Large ZIP archives
+*.zip
+*.zip.part*
+
+# Training outputs
+runs/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Operating system files
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+*.tmp
+*.log
